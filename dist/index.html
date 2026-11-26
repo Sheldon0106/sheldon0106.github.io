@@ -63,6 +63,15 @@
         <h2 id="publications-title">Publications &amp; manuscripts</h2>
         <p class="contribution-note">* Equal contribution</p>
         <div class="publications-list">
+          <article class="publication" data-kind="journal">
+            <div class="publication-meta"><span class="year">2026</span><span class="publication-status">Published · eClinicalMedicine</span></div>
+            <h3>Development and external validation of an interpretable machine learning score for early sepsis identification in the emergency department: a multicentre retrospective cohort study</h3>
+            <p class="authors">Jin, Y., <strong>Huang, X.</strong>, Wang, Y., Wacker, D. A., Puskarich, M. A., and Xie, F.</p>
+            <p class="venue"><em>eClinicalMedicine</em>, 102, 104346.</p>
+            <p class="publication-description">We developed and externally validated a sepsis risk score using nine variables available at triage. The study included more than 3.7 million emergency department encounters across three health systems.</p>
+            <div class="paper-links"><a href="https://doi.org/10.1016/j.eclinm.2026.104346" target="_blank" rel="noopener noreferrer">Journal article <span aria-hidden="true">↗</span></a><a href="https://github.com/fengx13/ESRP-sepsis" target="_blank" rel="noopener noreferrer">Study code <span aria-hidden="true">↗</span></a></div>
+            <details><summary>My contribution</summary><p>I harmonized the cohorts, managed the study database, and produced the figures for the validation analyses. Yanwei Jin and I verified the underlying data.</p></details>
+          </article>
           <article class="publication" data-kind="manuscript">
             <div class="publication-meta"><span class="year">2026</span><span class="publication-status preparation">Submitted · JAMIA</span></div>
             <h3>ActionRef: Learning Reference Thresholds and Guiding Clinical Risk Threshold Selection</h3>
@@ -76,16 +85,8 @@
             <h3>RADAR: A Guideline-Grounded Multi-Agent System for the Emergency-Department Sepsis Pathway</h3>
             <p class="authors">Jin, Y.*, <strong>Huang, X.*</strong>, Chandu, H. P., Xiong, X., Lin, M., and Xie, F.</p>
             <p class="venue">NeurIPS 2026 Workshop on GenAI4Health · Demonstration Paper Track</p>
-            <div class="paper-links"><a href="https://openreview.net/forum?id=x2pFPT2MUT" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/fengx13/RADAR" target="_blank" rel="noopener noreferrer">Code &amp; demo <span aria-hidden="true">↗</span></a></div>
-            <details><summary>My contribution</summary><p>As a co-first author, I co-developed a guideline-grounded system that connects clinical knowledge graphs with a shared patient state. I built core patient-data and evidence-integration workflows and contributed to the public software package and interactive demo.</p></details>
-          </article>
-          <article class="publication" data-kind="manuscript">
-            <div class="publication-meta"><span class="year">2026</span><span class="publication-status accepted">Accepted · eClinicalMedicine</span></div>
-            <h3>Development and Multicenter External Validation of a Data-Driven Scoring System for Early and Rapid Identification of Sepsis in Emergency Departments</h3>
-            <p class="authors">Jin, Y., <strong>Huang, X.</strong>, Wang, Y., Wacker, D. A., Puskarich, M. A., and Xie, F.</p>
-            <p class="venue">Preprint available on medRxiv</p>
-            <div class="paper-links"><a href="https://doi.org/10.1101/2025.09.27.25336784" target="_blank" rel="noopener noreferrer">Preprint <span aria-hidden="true">↗</span></a><a href="https://github.com/Sheldon0106/ESRP_validation" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a></div>
-            <details><summary>My contribution</summary><p>I co-developed an interpretable sepsis risk score using more than 2.2 million emergency-department encounters. My work included cohort harmonization and model-development and external-validation workflows across UMN, MIMIC-IV-ED, and Stanford MC-MED.</p></details>
+            <div class="paper-links"><a href="https://openreview.net/forum?id=x2pFPT2MUT" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/fengx13/RADAR" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://fengx13.github.io/RADAR/" target="_blank" rel="noopener noreferrer">Interactive demo <span aria-hidden="true">↗</span></a></div>
+            <details><summary>My contribution</summary><p>As a co-first author, I built the pipeline that replays a patient’s emergency department course. At each decision point, it updates the patient state using the information available at that time and retrieves relevant guidance from a clinical knowledge graph.</p></details>
           </article>
         </div>
       </section>
@@ -93,10 +94,10 @@
       <section id="experience" class="section" aria-labelledby="experience-title">
         <h2 id="experience-title">Research experience</h2>
         <div class="experience-list">
-          <article class="experience-item"><div class="experience-heading"><h3>National University of Singapore</h3><p class="date">Sep 2026 — Present</p></div><p class="experience-role">Research Assistant · Yu Liu Lab</p><p class="experience-unit">Department of Biomedical Engineering</p><p>Knowledge-centric clinical AI, evidence verification, and adaptive decision-making under incomplete and evolving patient information.</p></article>
-          <article class="experience-item"><div class="experience-heading"><h3>Peking University</h3><p class="date">May 2026 — Present</p></div><p class="experience-role">Research collaboration · Dr. Shenda Hong</p><p class="experience-unit">National Institute of Health Data Science</p><p>Multicenter target trial emulations of hydrocortisone initiation during vasopressor support, alongside statistical and deep learning models of evolving ICU physiology.</p></article>
+          <article class="experience-item"><div class="experience-heading"><h3>National University of Singapore</h3><p class="date">Sep 2026 — Present</p></div><p class="experience-role">Research Assistant · Yu Liu Lab</p><p class="experience-unit">Department of Biomedical Engineering</p><p>I evaluate how clinical AI agents seek additional evidence and revise decisions as new patient information arrives.</p></article>
+          <article class="experience-item"><div class="experience-heading"><h3>Peking University</h3><p class="date">May 2026 — Present</p></div><p class="experience-role">Research collaboration · Dr. Shenda Hong</p><p class="experience-unit">National Institute of Health Data Science</p><p>I study when hydrocortisone is started during vasopressor support and how well ICU forecasts transfer between hospitals. A <a href="https://github.com/Sheldon0106/clinical-dynamics-lab" target="_blank" rel="noopener noreferrer">synthetic forecasting demo</a> shows how sampling frequency and reporting delays affect what can be predicted and evaluated.</p></article>
           <article class="experience-item"><div class="experience-heading"><h3>University of Minnesota Twin Cities</h3><p class="date">May 2025 — Present</p></div><p class="experience-role">Research with Dr. Feng Xie</p><p class="experience-unit">Division of Computational Health Sciences</p><p>Interpretable clinical prediction, behavior-informed decision-making, LLM-augmented risk scores, and guideline-grounded AI systems. Projects include ActionRef, RADAR, and multicenter sepsis risk prediction.</p></article>
-          <article class="experience-item"><div class="experience-heading"><h3>University of Minnesota Twin Cities</h3><p class="date">Jul 2025 — Oct 2025</p></div><p class="experience-role">Research in Dr. Jie Ding's group, with guidance from Jin Du</p><p class="experience-unit">School of Statistics</p><p>Exploration of AI agents for collaborative scientific workflows, biomedical document understanding, and structured knowledge extraction.</p></article>
+          <article class="experience-item"><div class="experience-heading"><h3>University of Minnesota Twin Cities</h3><p class="date">Nov 2024 — Apr 2025</p></div><p class="experience-role">Research in Dr. Jie Ding's group, with guidance from Jin Du</p><p class="experience-unit">School of Statistics</p><p>Exploration of AI agents for collaborative scientific workflows, biomedical document understanding, and structured knowledge extraction.</p></article>
         </div>
       </section>
 
