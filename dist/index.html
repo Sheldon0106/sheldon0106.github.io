@@ -49,13 +49,12 @@
     <main id="main" tabindex="-1">
       <section id="research" class="section" aria-labelledby="research-title">
         <h1 id="research-title">Research</h1>
-        <p>My research lies at the intersection of statistics, machine learning, and healthcare. I study how predictive models, real-world evidence, and clinical knowledge can support reliable decisions.</p>
+        <p>I develop statistical and machine learning methods for clinical decision support. My work in emergency and critical care examines how decisions change as new evidence arrives and how well models transfer between hospitals.</p>
         <h2>Research interests</h2>
-        <p>From predicting risk to understanding when, why, and how to act.</p>
         <ul class="research-list">
-          <li><strong>Statistical learning and clinical decision-making.</strong> Developing interpretable prediction methods that transfer across settings and connect risk estimates with clinical actions and resource constraints.</li>
-          <li><strong>Causal inference and real-world evidence.</strong> Studying treatment strategies, patient heterogeneity, and evolving health trajectories through target trial emulation and longitudinal modeling.</li>
-          <li><strong>Knowledge-centric and trustworthy clinical AI.</strong> Integrating clinical guidelines, knowledge graphs, and adaptive reasoning to support decisions under incomplete and changing information.</li>
+          <li><strong>Risk prediction and decision-making.</strong> When a hospital adopts a risk score, how should it choose an alert threshold given the number of patients its team can reassess?</li>
+          <li><strong>Causal inference and longitudinal modeling.</strong> How can we compare starting a treatment now with waiting when the changes that prompt treatment also predict the outcome?</li>
+          <li><strong>Clinical AI agents.</strong> When an agent revises its recommendation, which new finding prompted the change, and does the evidence support it?</li>
         </ul>
       </section>
 
@@ -74,19 +73,20 @@
           </article>
           <article class="publication" data-kind="manuscript">
             <div class="publication-meta"><span class="year">2026</span><span class="publication-status preparation">Submitted · JAMIA</span></div>
-            <h3>ActionRef: Learning Reference Thresholds and Guiding Clinical Risk Threshold Selection</h3>
+            <h3>ActionRef: Anchoring Alert Thresholds to Local Clinical Practice When Adopting a Risk Score</h3>
             <p class="authors"><strong>Huang, X.</strong>, Patel, S., Jin, Y., Mai, X., Chu, C., Hou, J., Puskarich, M. A., and Xie, F.</p>
-            <p class="publication-description">Learning behavioral reference thresholds and making clinical operating trade-offs explicit.</p>
+            <p class="publication-description">ActionRef estimates reference thresholds from recorded clinical decisions. It then compares alternative thresholds in terms of missed cases, false alerts, and the workload a team can handle.</p>
             <div class="paper-links"><a href="https://github.com/Sheldon0106/ActionRef" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://sheldon0106.github.io/ActionRef/" target="_blank" rel="noopener noreferrer">Documentation <span aria-hidden="true">↗</span></a></div>
-            <details><summary>My contribution</summary><p>I developed a general framework that learns reference risk thresholds from observed clinical actions and guides selection under workload constraints. I led multicenter evaluation and packaged the method as reusable Python software.</p></details>
+            <details><summary>My contribution</summary><p>I developed the method, led the evaluation across hospitals, and released the Python package with a worked example using synthetic data.</p></details>
           </article>
           <article class="publication" data-kind="workshop">
             <div class="publication-meta"><span class="year">2026</span><span class="publication-status accepted">Workshop · Accepted</span></div>
             <h3>RADAR: A Guideline-Grounded Multi-Agent System for the Emergency-Department Sepsis Pathway</h3>
             <p class="authors">Jin, Y.*, <strong>Huang, X.*</strong>, Chandu, H. P., Xiong, X., Lin, M., and Xie, F.</p>
             <p class="venue">NeurIPS 2026 Workshop on GenAI4Health · Demonstration Paper Track</p>
-            <div class="paper-links"><a href="https://openreview.net/forum?id=x2pFPT2MUT" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/fengx13/RADAR" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://fengx13.github.io/RADAR/" target="_blank" rel="noopener noreferrer">Interactive demo <span aria-hidden="true">↗</span></a></div>
-            <details><summary>My contribution</summary><p>As a co-first author, I built the pipeline that replays a patient’s emergency department course. At each decision point, it updates the patient state using the information available at that time and retrieves relevant guidance from a clinical knowledge graph.</p></details>
+            <p class="publication-description">RADAR uses retrieval-augmented generation (RAG) to ground its recommendations in clinical guidelines. Several agents reassess a patient as new findings arrive, from triage through the first six hours of emergency care.</p>
+            <div class="paper-links"><a href="https://neurips.cc/virtual/2026/loc/sydney/177598" target="_blank" rel="noopener noreferrer">Workshop <span aria-hidden="true">↗</span></a><a href="https://openreview.net/forum?id=x2pFPT2MUT" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/fengx13/RADAR" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://fengx13.github.io/RADAR/" target="_blank" rel="noopener noreferrer">Interactive demo <span aria-hidden="true">↗</span></a></div>
+            <details><summary>My contribution</summary><p>I designed and implemented the pipeline that reconstructs the record available at each decision point, updates the agents’ shared patient state, and connects their questions to guidance from a clinical knowledge graph.</p></details>
           </article>
         </div>
       </section>
@@ -94,9 +94,9 @@
       <section id="experience" class="section" aria-labelledby="experience-title">
         <h2 id="experience-title">Research experience</h2>
         <div class="experience-list">
-          <article class="experience-item"><div class="experience-heading"><h3>National University of Singapore</h3><p class="date">Sep 2026 — Present</p></div><p class="experience-role">Research Assistant · Yu Liu Lab</p><p class="experience-unit">Department of Biomedical Engineering</p><p>I evaluate how clinical AI agents seek additional evidence and revise decisions as new patient information arrives.</p></article>
-          <article class="experience-item"><div class="experience-heading"><h3>Peking University</h3><p class="date">May 2026 — Present</p></div><p class="experience-role">Research collaboration · Dr. Shenda Hong</p><p class="experience-unit">National Institute of Health Data Science</p><p>I study when hydrocortisone is started during vasopressor support and how well ICU forecasts transfer between hospitals. A <a href="https://github.com/Sheldon0106/clinical-dynamics-lab" target="_blank" rel="noopener noreferrer">synthetic forecasting demo</a> shows how sampling frequency and reporting delays affect what can be predicted and evaluated.</p></article>
-          <article class="experience-item"><div class="experience-heading"><h3>University of Minnesota Twin Cities</h3><p class="date">May 2025 — Present</p></div><p class="experience-role">Research with Dr. Feng Xie</p><p class="experience-unit">Division of Computational Health Sciences</p><p>Interpretable clinical prediction, behavior-informed decision-making, LLM-augmented risk scores, and guideline-grounded AI systems. Projects include ActionRef, RADAR, and multicenter sepsis risk prediction.</p></article>
+          <article class="experience-item"><div class="experience-heading"><h3>National University of Singapore</h3><p class="date">Sep 2026 — Present</p></div><p class="experience-role">Research Assistant · Yu Liu Lab</p><p class="experience-unit">Department of Biomedical Engineering</p><p>I study how clinical AI agents decide when to request more information. I trace which findings they cite and test whether the evidence they cite explains changes in their recommendations.</p></article>
+          <article class="experience-item"><div class="experience-heading"><h3>Peking University</h3><p class="date">May 2026 — Present</p></div><p class="experience-role">Research collaboration · Dr. Shenda Hong</p><p class="experience-unit">National Institute of Health Data Science</p><p>I designed a target trial emulation to study the timing of hydrocortisone during vasopressor support and analyzed ICU records from MIMIC-IV and eICU. I also trained a world model and used paired simulations to test whether the best predictor of the next measurement also gives the most accurate comparison of treatment strategies. My <a href="https://github.com/Sheldon0106/clinical-dynamics-lab" target="_blank" rel="noopener noreferrer">synthetic examples</a> illustrate the two evaluation tasks.</p></article>
+          <article class="experience-item"><div class="experience-heading"><h3>University of Minnesota Twin Cities</h3><p class="date">May 2025 — Present</p></div><p class="experience-role">Research with Dr. Feng Xie</p><p class="experience-unit">Division of Computational Health Sciences</p><p>I worked on an interpretable sepsis score for emergency triage. A clinician’s question about when to act on the score led me to develop ActionRef. With RADAR, I studied how to update decision support as test results arrive.</p></article>
           <article class="experience-item"><div class="experience-heading"><h3>University of Minnesota Twin Cities</h3><p class="date">Nov 2024 — Apr 2025</p></div><p class="experience-role">Research in Dr. Jie Ding's group, with guidance from Jin Du</p><p class="experience-unit">School of Statistics</p><p>Exploration of AI agents for collaborative scientific workflows, biomedical document understanding, and structured knowledge extraction.</p></article>
         </div>
       </section>
